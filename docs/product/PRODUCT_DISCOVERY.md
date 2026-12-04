@@ -106,4 +106,6 @@ Stakeholders: **project owner/requester — UNKNOWN identity and UNKNOWN success
 
 ---
 
-**Validation owed before this becomes requirements:** answers to Q6–Q7 (top priority), then §4/Q0.1–Q0.5. On approval, confirmed lines migrate into `docs/REQUIREMENTS.md` (Stage 1); unconfirmed lines stay here or are discarded.
+**Validation owed before this becomes requirements:** answers to Q6–Q7 (top priority), then the five open questions in `PROJECT_STATUS.md` §4. On approval, confirmed lines migrate into `docs/requirements/SRS.md` (Stage 1); unconfirmed lines stay here or are discarded.
+
+> **Update 2026-12-01 (owner brief):** Q6/Q7 are now effectively answered by the owner — direction is a **bus ticket booking platform** (interpretation (a)), built as a serious solo portfolio project; owner = project owner. §1–§6 remain hypotheses until the SRS is formally approved. Assumptions **A2 (fully simulated payments), A3 (single-user/offline), A4 (synthetic-only data)** are now **challenged** by the stated stack (SSLCommerz, Better Auth, MongoDB) — see `DECISIONS.md` DEC-004.

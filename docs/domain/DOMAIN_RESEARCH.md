@@ -66,7 +66,7 @@
 - **VERIFIED:** `TripModifications` + `ReplacementStop` model detours (marked experimental) [S3].
 - **VERIFIED (cross-domain):** "bus replacement service" / *bustitution* / *bus bridge* substitutes for suspended rail service due to maintenance, breakdown, accident or strike; sometimes inherits the replaced line's number with a prefix [S6].
 - **ASSUMPTION:** passenger-handling policy when *our* bus trip is cancelled (rebook vs refund vs replacement seat) — per-operator policy, unresearched.
-- **DESIGN OPTIONS:** disruption = alert attached to trip; replacement = new trip linked to cancelled trip; whether delays are simulated at all (scope-relevant to interpretation (b) in `PRODUCT_DISCOVERY.md` §2).
+- **DESIGN OPTIONS:** disruption = alert attached to trip; replacement = new trip linked to cancelled trip; whether delays are simulated at all (scope-relevant to interpretation (b) in `../product/PRODUCT_DISCOVERY.md` §2).
 
 ## 8. Operator operations
 
@@ -77,7 +77,7 @@
 
 ## 9. Challenge: what this research implies
 
-1. **The domain is two products fused:** *inventory/scheduling* (GTFS-shaped, well-specified) and *commerce* (PNR/ticket/hold/refund, mostly air/rail-sourced here). Building both is a different project from building either — this reinforces `PRODUCT_DISCOVERY.md` §0.
+1. **The domain is two products fused:** *inventory/scheduling* (GTFS-shaped, well-specified) and *commerce* (PNR/ticket/hold/refund, mostly air/rail-sourced here). Building both is a different project from building either — this reinforces `../product/PRODUCT_DISCOVERY.md` §0.
 2. **No bus-specific reservation standard was found** in this session. Every §5–§6 claim is borrowed from air/rail or unsourced; flagging honestly beats fake authority.
 3. **"Simulator" scope pressure:** §7–§8 are where a simulation would live; §3–§6 are where a booking app lives. Research does not resolve which one we are building — only you can.
 4. **Search was unavailable**, so citations are six fetched sources, not a systematic survey. Claims beyond them are labeled `ASSUMPTION` rather than dressed up.
